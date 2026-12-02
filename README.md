@@ -1,6 +1,6 @@
 <div align="center">
 
-![Fawzul Azhim Mumin — Data Analyst | SQL, Python & AI Systems](assets/banner.svg)
+![Fawzul Azhim Mumin, Data Analyst | SQL, Python & AI Systems](assets/banner.svg)
 
 </div>
 
@@ -15,10 +15,10 @@ Data Analyst at Insignia with a background in data engineering and AI systems. I
 
 ## What I do
 
-- **Data analysis** — SQL querying and aggregation, statistical analysis, and turning business questions into data answers.
-- **Data & database engineering** — SQL Server and Azure databases, stored procedures, multi-source aggregation into production tables, data catalog metadata.
-- **RAG & LLM systems** — retrieval over Elasticsearch, tiered query routing that cuts LLM calls, streaming APIs, tiered caching.
-- **Applied machine learning** — image classification with transfer learning, tabular regression with gradient boosting.
+- **Data analysis**: SQL querying and aggregation, statistical analysis, and turning business questions into data answers.
+- **Data & database engineering**: SQL Server and Azure databases, stored procedures, multi-source aggregation into production tables, data catalog metadata.
+- **RAG & LLM systems**: retrieval over Elasticsearch, tiered query routing that cuts LLM calls, streaming APIs, tiered caching.
+- **Applied machine learning**: image classification with transfer learning, tabular regression with gradient boosting.
 
 ## Featured projects
 
@@ -51,10 +51,10 @@ Also: T-SQL / stored procedures, ETL pipelines, OpenMetadata, LightGBM, Efficien
 
 ## Experience
 
-- **Data Analyst**, Insignia (PT Kreasi Media Asia) — Dec 2026 to present
-- **Data Processing and Analysis**, Pusdatin, Ministry of Primary and Secondary Education — Nov 2025 to Dec 2026
-- **Database Engineer / DBA**, PT Bersama Teknologi Unggul — May 2026 to Aug 2026
-- **Assistant and Instructor**, LePKom, Gunadarma University — Sep 2023 to Aug 2026
+- **Data Analyst**, Insignia (PT Kreasi Media Asia), Dec 2026 to present
+- **Data Processing and Analysis**, Pusdatin, Ministry of Primary and Secondary Education, Nov 2025 to Dec 2026
+- **Database Engineer / DBA**, PT Bersama Teknologi Unggul, May 2026 to Aug 2026
+- **Assistant and Instructor**, LePKom, Gunadarma University, Sep 2023 to Aug 2026
 
 ## Education and certification
 
