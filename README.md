@@ -65,6 +65,6 @@ Also: T-SQL / stored procedures, ETL pipelines, OpenMetadata, LightGBM, Efficien
 
 <div align="center">
 
-![](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer)
+![](https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,60:103448,100:0c4a5a&height=100&section=footer)
 
 </div>
