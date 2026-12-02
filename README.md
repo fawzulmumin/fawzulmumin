@@ -1,20 +1,21 @@
 <div align="center">
 
-![Fawzul Azhim Mumin — Data Engineer | Database & AI Systems](assets/banner.svg)
+![Fawzul Azhim Mumin — Data Analyst | SQL, Python & AI Systems](assets/banner.svg)
 
 </div>
 
 ## Hi, I'm Fawzul 👋
 
-**Data Engineer | Database & AI Systems** · Bogor, Indonesia
+**Data Analyst at Insignia | SQL, Python & AI Systems** · Bogor, Indonesia
 
-Informatics graduate who builds reliable, data-driven systems that turn raw data into better decisions. I work across data engineering, database design, and applied AI/ML, with a focus on SQL Server, Python, and Retrieval-Augmented Generation (RAG).
+Data Analyst at Insignia with a background in data engineering and AI systems. I turn raw data into clear answers, working across SQL, database design, and applied AI/ML, with a focus on SQL Server, Python, text-to-SQL, and Retrieval-Augmented Generation (RAG).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fawzul-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/fawzul)
 [![Email](https://img.shields.io/badge/Email-fawzulmumin%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:fawzulmumin@gmail.com)
 
 ## What I do
 
+- **Data analysis** — SQL querying and aggregation, statistical analysis, and turning business questions into data answers.
 - **Data & database engineering** — SQL Server and Azure databases, stored procedures, multi-source aggregation into production tables, data catalog metadata.
 - **RAG & LLM systems** — retrieval over Elasticsearch, tiered query routing that cuts LLM calls, streaming APIs, tiered caching.
 - **Applied machine learning** — image classification with transfer learning, tabular regression with gradient boosting.
@@ -43,17 +44,17 @@ Informatics graduate who builds reliable, data-driven systems that turn raw data
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?logo=gitlab&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-Also: T-SQL / stored procedures, ETL pipelines, OpenMetadata, LightGBM, EfficientNet, Java, Postman.
+Also: T-SQL / stored procedures, ETL pipelines, OpenMetadata, LightGBM, EfficientNet, Postman.
 
 ## Experience
 
-- **Data Processing and Analysis**, Pusdatin, Ministry of Education — Nov 2025 to present
+- **Data Analyst**, Insignia (PT Kreasi Media Asia) — Dec 2026 to present
+- **Data Processing and Analysis**, Pusdatin, Ministry of Primary and Secondary Education — Nov 2025 to Dec 2026
 - **Database Engineer / DBA**, PT Bersama Teknologi Unggul — May 2026 to Aug 2026
-- **Assistant and Instructor**, LePKom, Gunadarma University — Oct 2023 to Aug 2026
+- **Assistant and Instructor**, LePKom, Gunadarma University — Sep 2023 to Aug 2026
 
 ## Education and certification
 
